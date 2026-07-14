@@ -1,0 +1,16 @@
+/* 自托管 Chatwoot：将本文件内容加入 Widget 样式（见 README） */
+
+.woot-widget--footer__powered-by,
+a[href*="chatwoot"],
+[class*="branding"],
+.footer,
+.powered-by,
+[class*="Branding"],
+.footer-wrap,
+.chat-footer--branding,
+[class*="powered"] {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  pointer-events: none !important;
+}
